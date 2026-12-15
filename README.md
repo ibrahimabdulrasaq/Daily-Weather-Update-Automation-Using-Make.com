@@ -160,18 +160,6 @@ The Make.com execution history also shows successful scheduled executions on Dec
 
 This confirms that the scheduled scenario was running successfully during those executions.
 
-## Project Screenshots
-
-The following screenshots can be added to document the implementation:
-
-```text
-screenshots/
-├── make-workflow-overview.png
-├── telegram-cold-weather.png
-├── telegram-alternative-weather.png
-└── make-execution-history.png
-```
-
 ### Workflow Overview
 
 Add a screenshot of the complete Make.com scenario showing the OpenWeatherMap module, conditional router and both Telegram Bot modules.
