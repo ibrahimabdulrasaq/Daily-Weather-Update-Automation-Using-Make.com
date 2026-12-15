@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+<img width="1331" height="583" alt="Weather Update Scenerio Snapodshot" src="https://github.com/user-attachments/assets/f4f57ef9-7799-4bae-8201-e2d383327f35" />
+
 This Daily Weather Update Automation is a workflow built with Make.com that retrieves current weather information using the OpenWeatherMap API and sends personalised weather notifications through Telegram.
 
 The automation checks the temperature and uses conditional routing to determine which notification to send.
@@ -88,6 +90,8 @@ This scenario serves as the main environment for building and managing the workf
 ### Step 3: Configure OpenWeatherMap
 
 I added the OpenWeatherMap module to the scenario and selected the **Get Current Weather** action.
+
+<img width="452" height="503" alt="OpenWeathereMap Module" src="https://github.com/user-attachments/assets/4df9fbea-7a13-4efe-ab94-ad16106a7513" />
 
 This module connects to the external weather service and retrieves current weather information for use in the subsequent workflow steps.
 
