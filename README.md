@@ -13,7 +13,7 @@ The automation checks the temperature and uses conditional routing to determine 
 
 The scenario is configured to run automatically every morning at 7:00 AM.
 
-## Business Problem
+## Automation Need
 
 Checking weather conditions manually every morning can become repetitive, especially when the information is needed before starting the day's activities.
 
